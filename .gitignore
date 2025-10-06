@@ -1,0 +1,6 @@
+env
+routers/__pycache__
+.env
+config/__pycache__
+services/__pycache__
+middlewares/__pycache__/auth.cpython-310.pyc
